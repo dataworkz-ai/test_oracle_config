@@ -1,0 +1,66 @@
+{
+  "annotations": {
+    "changelogDate": "20260607020717"
+  },
+  "applications": ["test_oracle_config"],
+  "dto": "mapstruct",
+  "entityTableName": "acct_fed_bkup_wthld_13624",
+  "fields": [
+    {
+      "fieldName": "acctId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "acctPartKey",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "crePgmNa",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "creUidCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "fedBkupWthldCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "isoCtryCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "lgclDelDa",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "revsnPgmNa",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "revsnUidCd",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "revsnUt",
+      "fieldType": "Instant"
+    }
+  ],
+  "name": "AcctFedBkupWthld13624",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityField": "fedBkupWthldCd",
+      "otherEntityName": "fedBkupWthldCtry13622",
+      "otherEntityRelationshipName": "acctFedBkupWthld13624s",
+      "relationshipName": "fedBkupWthldCtries",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "service": "serviceClass"
+}

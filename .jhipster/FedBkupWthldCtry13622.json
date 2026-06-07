@@ -1,0 +1,36 @@
+{
+  "annotations": {
+    "changelogDate": "20260607020817"
+  },
+  "applications": ["test_oracle_config"],
+  "dto": "mapstruct",
+  "entityTableName": "fed_bkup_wthld_ctry_13622",
+  "fields": [
+    {
+      "fieldName": "fedBkupWthldCd",
+      "fieldType": "String",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "isoCtryCd",
+      "fieldType": "String",
+      "options": {
+        "id": true
+      }
+    }
+  ],
+  "name": "FedBkupWthldCtry13622",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityName": "acctFedBkupWthld13624",
+      "otherEntityRelationshipName": "fedBkupWthldCtries",
+      "relationshipName": "acctFedBkupWthld13624s",
+      "relationshipSide": "right",
+      "relationshipType": "one-to-many"
+    }
+  ],
+  "service": "serviceClass"
+}
